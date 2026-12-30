@@ -12,8 +12,8 @@
 
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/singularity-telemetry-dark.svg">
-  <img alt="Mission telemetry for Horizon I: 1 years on GitHub, 11 contributions in the last 12 months, 2 active days, longest streak 1 days, 0 stars, 0 followers." src="./assets/singularity-telemetry-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg">
+  <img width="100%" src="assets/snake-light.svg" alt="A snake eating its way through my GitHub contribution calendar">
 </picture>
 </p>
 
