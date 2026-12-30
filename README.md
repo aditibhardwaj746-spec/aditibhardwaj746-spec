@@ -13,7 +13,7 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg">
-  <img width="100%" src="assets/snake-light.svg" alt="A snake eating its way through my GitHub contribution calendar">
+  <img width="100%" src="assets/snake-dark.svg" alt="A snake eating its way through my GitHub contribution calendar">
 </picture>
 </p>
 
